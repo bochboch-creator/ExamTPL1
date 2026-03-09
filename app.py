@@ -4,3 +4,5 @@ print("Somme :", sum(data))
 print("Moyenne :", sum(data)/len(data))
 print("Max :", max(data))
 
+print(min:,min(data))
+print(min:, min(data))
